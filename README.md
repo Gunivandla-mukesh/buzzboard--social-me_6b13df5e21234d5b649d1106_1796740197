@@ -1,6 +1,4 @@
-# Demo Repo
 # BuzzBoard | Social Media Campaign Planner & Approval Hub
-
 A Salesforce Lightning application for centralized social media campaign planning, content approval, scheduling and engagement tracking.
 
 **Platform:** Salesforce Developer Edition · **Project:** SkillWallet – Salesforce Platform Developer (Group Project) · **Evidence:** December 2026
